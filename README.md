@@ -7,4 +7,4 @@ Dispense universitarie redatte a partire dalle slide del corso e approfondite co
 
 | Lezione | File |
 |---|---|
-| 5.1 – Il livello software: dal sorgente all'eseguibile | [lezione-5-1-livello-software.md](lezione-5-1-livello-software.md) |
+| 5.1 – Il livello software: dal sorgente all'eseguibile | [Markdown](lezione-5-1-livello-software.md) · [PDF](lezione-5-1-livello-software.pdf) |
